@@ -1,10 +1,34 @@
 # 🧙 One Ring Identity Platform
 
-A Lord of the Rings themed Identity and Access Management (IAM), Active Directory, and Systems Administration lab built on Microsoft Hyper-V.
+A Lord of the Rings themed Identity and Access Management (IAM), Active Directory, and Identity Governance Administration (IGA) lab built on Microsoft Hyper-V.
 
-The goal of this project is to simulate an enterprise Identity Governance and Administration (IGA) environment using Active Directory, RBAC, access governance, lifecycle management, and security administration concepts within a Middle-earth themed organization.
+The goal of this project is to simulate an enterprise identity environment using:
 
----
+- Active Directory
+- RBAC (Role-Based Access Control)
+- Identity Governance
+- Lifecycle Management
+- Access Reviews
+- MFA
+- Security Monitoring
+- Automation
+
+## 📚 Documentation
+
+Detailed project documentation is available in the Wiki:
+
+➡️ **[ORIP Wiki](../../wiki)**
+
+### Quick Links
+
+- [Architecture Overview](../../wiki/Architecture-Overview)
+- [Active Directory Design](../../wiki/Active-Directory-Design)
+- [RBAC & AGDLP Model](../../wiki/RBAC-and-AGDLP)
+- [Identity Governance](../../wiki/Identity-Governance)
+- [Provisioning Workflows](../../wiki/Provisioning-Workflows)
+- [File Server Permissions](../../wiki/File-Server-Permissions)
+- [Automation](../../wiki/Automation)
+- [Roadmap](../../wiki/Roadmap)
 
 # Current Environment
 
